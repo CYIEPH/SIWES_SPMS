@@ -1,8 +1,8 @@
-# SIWES_PRAC
+# STUDENT PROFILE MANAGEMENT SYSTEM (SPMS)
 ### Student Industrial Work Experience Scheme – Practical Project
 
 Hello, good morning, dear colleagues!
-My name is **Saifullahi Salisu Muhammad**, and I'd like to introduce you to this little project and what we intend to achieve together.
+My name is ***Saifullahi Salisu Muhammad***, and I'd like to introduce you to this little project and what we intend to achieve together.
 
 ## About the Project
 **SIWES_PRAC** is a collaborative learning project aimed at developing a simple **Student Profile Management System** (SPMS). The project is intended to provide us with practical experience in open-source software development (as we learned in SEN 307), and to help us acquire some of the technical skills and knowledge required for our upcoming undergraduate Final Year Projects (FYP).
