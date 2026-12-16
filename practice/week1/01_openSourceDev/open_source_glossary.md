@@ -80,4 +80,4 @@ Write a short explanation.
 
 ## 6. Conclusion
 
-Write a short summary of what you learned.
+Write a short summary of what you learned. Remember, we will use this to practicallhy demostrate how collaboration is done and how we can make PRs (pull requests) and create issues.
