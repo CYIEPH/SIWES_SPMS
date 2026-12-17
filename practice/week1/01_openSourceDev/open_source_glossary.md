@@ -196,7 +196,7 @@ Users can still help projects by reporting bugs, describing problems and sharing
 | Contributor | A person who contributes to a project. |
 | Licence | The legal terms governing the use and distribution of software. |
 | Commit history | The chronological record of commits in a repository. |
-| Default branch | The branch GitHub uses as the repository's primary branch, commonly named `main`. |
+| Default branch | The branch GitHub uses as the repository's primary branch, commonly named `main` or usually changed to `master`. |
 
 ## 8. Why Developers Study Open-source Projects
 
