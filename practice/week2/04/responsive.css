@@ -1,0 +1,279 @@
+
+/*
+=========================================================
+STUDENT PROFILE MANAGEMENT SYSTEM
+Week 2 - Day 4: Responsive Design
+
+File: responsive.css
+
+Purpose:
+Extends the Day 3 foundational stylesheet to make
+the existing SPMS pages adapt to different screen sizes.
+=========================================================
+*/
+
+
+/* =======================================================
+   1. MOBILE-FIRST PAGE STRUCTURE
+   ======================================================= */
+
+/*
+   Flexbox allows the footer to remain near the
+   bottom of the viewport on pages with little content.
+*/
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-wrap: break-word;
+}
+
+
+/* =======================================================
+   2. RESPONSIVE HEADER
+   ======================================================= */
+
+header {
+    padding: 15px;
+}
+
+
+header h1 {
+    font-size: 22px;
+}
+
+
+/* =======================================================
+   3. RESPONSIVE NAVIGATION
+   ======================================================= */
+
+/*
+   Navigation links are arranged using Flexbox.
+
+   On small screens, links can wrap onto additional
+   lines instead of overflowing the viewport.
+*/
+
+header nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+
+header nav a {
+    display: inline-block;
+    margin: 0;
+    padding: 8px;
+}
+
+
+/* =======================================================
+   4. RESPONSIVE MAIN CONTENT
+   ======================================================= */
+
+/*
+   calc() calculates a CSS value.
+
+   The main container occupies the viewport width
+   minus 24px, leaving space on both sides.
+*/
+
+main {
+    width: calc(100% - 24px);
+    max-width: 900px;
+    margin: 15px auto;
+    padding: 15px;
+
+    /*
+       Allows the main content area to occupy
+       available vertical space.
+    */
+
+    flex: 1;
+    min-width: 0;
+}
+
+
+main h2 {
+    font-size: 21px;
+}
+
+
+/* =======================================================
+   5. RESPONSIVE FORMS
+   ======================================================= */
+
+form {
+    width: 100%;
+}
+
+
+fieldset {
+    min-width: 0;
+    padding: 12px;
+}
+
+
+/*
+   Prevent form controls from becoming wider
+   than their containing element.
+*/
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+
+/*
+   A font size of 16px improves readability
+   and helps avoid automatic input zoom
+   in some mobile browsers.
+*/
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+    font-size: 16px;
+}
+
+
+/* =======================================================
+   6. RESPONSIVE BUTTONS
+   ======================================================= */
+
+/*
+   Buttons occupy the full available width
+   on smaller screens.
+*/
+
+form button {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    margin: 10px 0;
+}
+
+
+/* =======================================================
+   7. RESPONSIVE IMAGES
+   ======================================================= */
+
+/*
+   Images shrink when their containing element
+   becomes smaller.
+
+   height: auto preserves their aspect ratio.
+*/
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* =======================================================
+   8. RESPONSIVE FOOTER
+   ======================================================= */
+
+footer {
+    padding: 15px;
+    font-size: 14px;
+}
+
+
+/* =======================================================
+   9. TABLET MEDIA QUERY
+   ======================================================= */
+
+@media (min-width: 768px) {
+
+    header {
+        padding: 20px;
+    }
+
+
+    header h1 {
+        font-size: 26px;
+    }
+
+
+    header nav {
+        gap: 20px;
+    }
+
+
+    main {
+        width: 90%;
+        padding: 25px;
+        margin: 25px auto;
+    }
+
+
+    main h2 {
+        font-size: 24px;
+    }
+
+
+    fieldset {
+        padding: 18px;
+    }
+
+
+    /*
+       Buttons return to their natural width
+       on larger screens.
+    */
+
+    form button {
+        display: inline-block;
+        width: auto;
+        margin: 5px 8px 5px 0;
+    }
+
+}
+
+
+/* =======================================================
+   10. DESKTOP MEDIA QUERY
+   ======================================================= */
+
+@media (min-width: 1024px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+
+    main {
+        padding: 30px;
+    }
+
+
+    /*
+       Restricts the width of forms on large screens
+       to improve readability and usability.
+    */
+
+    form {
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+/* =======================================================
+   END OF RESPONSIVE STYLESHEET
+   ======================================================= */

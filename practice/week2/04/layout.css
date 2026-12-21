@@ -1,0 +1,358 @@
+
+/*
+=========================================================
+STUDENT PROFILE MANAGEMENT SYSTEM
+Week 2 - Day 4: CSS Layouts and Responsive Design
+
+File: layout.css
+
+Purpose:
+Demonstrates CSS display values, Flexbox, Grid,
+positioning and mobile-first responsive layouts.
+=========================================================
+*/
+
+
+/* =======================================================
+   1. PRACTICE SECTIONS
+   ======================================================= */
+
+.practice-section {
+    margin-bottom: 30px;
+    padding: 20px;
+    border: 1px solid #dddddd;
+    border-radius: 6px;
+}
+
+
+/* =======================================================
+   2. BLOCK ELEMENTS
+   ======================================================= */
+
+/*
+   Block elements start on a new line and normally
+   occupy the available width of their container.
+*/
+
+.block-example {
+    display: block;
+    background-color: #dbeafe;
+    border: 1px solid #93c5fd;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+
+/* =======================================================
+   3. INLINE ELEMENTS
+   ======================================================= */
+
+/*
+   Inline elements flow alongside surrounding text.
+*/
+
+.inline-example {
+    display: inline;
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 3px;
+}
+
+
+/* =======================================================
+   4. INLINE-BLOCK ELEMENTS
+   ======================================================= */
+
+/*
+   Inline-block elements remain in the inline flow
+   but allow width and height to be specified.
+*/
+
+.inline-block-example {
+    display: inline-block;
+    width: 85px;
+    padding: 10px;
+    margin: 4px;
+    background-color: #fef3c7;
+    border: 1px solid #fbbf24;
+    text-align: center;
+}
+
+
+/* =======================================================
+   5. FLEXBOX NAVIGATION
+   ======================================================= */
+
+/*
+   display: flex activates Flexbox.
+
+   justify-content centers the navigation links
+   along the main axis.
+
+   align-items centers them along the cross axis.
+
+   flex-wrap allows links to move onto another line
+   when there is insufficient horizontal space.
+*/
+
+.flex-navigation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.flex-navigation a {
+    margin: 0;
+}
+
+
+/* =======================================================
+   6. FLEXBOX CONTAINER
+   ======================================================= */
+
+/*
+   Mobile-first approach:
+
+   The default flex direction is column.
+
+   Items are arranged vertically on smaller screens.
+*/
+
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/*
+   flex: 1 allows items to grow and shrink
+   according to the available space.
+*/
+
+.flex-item {
+    flex: 1;
+    min-width: 0;
+    background-color: #17365d;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
+/* =======================================================
+   7. CSS GRID CONTAINER
+   ======================================================= */
+
+/*
+   The default mobile layout contains one column.
+
+   1fr represents one fraction of available grid space.
+
+   minmax(0, 1fr) allows the column to shrink
+   when available space becomes limited.
+*/
+
+.grid-container {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 15px;
+}
+
+
+/* =======================================================
+   8. GRID CARD STYLING
+   ======================================================= */
+
+.feature-card {
+    background-color: #f4f6f9;
+    border: 1px solid #dddddd;
+    padding: 18px;
+    border-radius: 6px;
+
+    /*
+       Flexbox is also used inside each grid card.
+
+       This demonstrates how Flexbox and Grid
+       can work together.
+    */
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+.feature-card h3 {
+    margin-top: 0;
+}
+
+
+/*
+   margin-top: auto pushes the link towards
+   the bottom of its flex container.
+*/
+
+main .card-link {
+    display: inline-block;
+    margin-top: auto;
+    background-color: #17365d;
+    color: #ffffff;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+
+main .card-link:hover {
+    background-color: #24527a;
+}
+
+
+/* =======================================================
+   9. RELATIVE POSITIONING
+   ======================================================= */
+
+/*
+   position: relative establishes a containing block
+   for the absolutely positioned status label.
+*/
+
+.position-container {
+    position: relative;
+    padding: 45px 20px 20px;
+    background-color: #f4f6f9;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+
+/* =======================================================
+   10. ABSOLUTE POSITIONING
+   ======================================================= */
+
+/*
+   The label is positioned 10px from the top
+   and right edges of its positioned container.
+
+   It is removed from normal document flow.
+*/
+
+.status-label {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #166534;
+    color: #ffffff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+
+/* =======================================================
+   11. RESPONSIVE SCREEN MESSAGES
+   ======================================================= */
+
+.screen-message {
+    background-color: #dbeafe;
+    border: 1px solid #93c5fd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+
+/*
+   Only the mobile message is displayed by default.
+*/
+
+.mobile-message {
+    display: block;
+}
+
+.tablet-message,
+.desktop-message {
+    display: none;
+}
+
+
+/* =======================================================
+   12. TABLET MEDIA QUERY
+   ======================================================= */
+
+/*
+   These rules apply when the viewport width
+   is at least 768 CSS pixels.
+*/
+
+@media (min-width: 768px) {
+
+    /*
+       Change Flexbox from a vertical layout
+       to a horizontal layout.
+    */
+
+    .flex-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+
+    /* Display grid cards in two columns */
+
+    .grid-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+
+    /* Display the tablet-sized layout message */
+
+    .mobile-message {
+        display: none;
+    }
+
+    .tablet-message {
+        display: block;
+    }
+
+}
+
+
+/* =======================================================
+   13. DESKTOP MEDIA QUERY
+   ======================================================= */
+
+/*
+   These rules apply when the viewport width
+   is at least 1024 CSS pixels.
+*/
+
+@media (min-width: 1024px) {
+
+    /* Display grid cards in three columns */
+
+    .grid-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+
+    /* Display the desktop-sized layout message */
+
+    .tablet-message {
+        display: none;
+    }
+
+    .desktop-message {
+        display: block;
+    }
+
+}
+
+
+/* =======================================================
+   END OF CSS LAYOUT PRACTICE
+   ======================================================= */

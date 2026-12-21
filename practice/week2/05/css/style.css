@@ -1,0 +1,520 @@
+
+/* ==================================================
+   STUDENT PROFILE MANAGEMENT SYSTEM
+   Week 2 - Day 5: Static Frontend Prototype
+   ================================================== */
+
+
+/* 1. CSS CUSTOM PROPERTIES
+   Define reusable design values in one location.
+   ================================================== */
+
+:root {
+    --primary: #17365d;
+    --primary-dark: #102641;
+    --background: #f4f6f9;
+    --surface: #ffffff;
+    --text: #243041;
+    --muted: #64748b;
+    --border: #d5dce5;
+    --radius: 8px;
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+
+/* 2. GLOBAL RESET AND BASE STYLES
+   ================================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: var(--background);
+    color: var(--text);
+
+    /* Keeps the footer at the bottom of short pages. */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--primary);
+    line-height: 1.3;
+}
+
+h1 {
+    font-size: 1.8rem;
+}
+
+h2 {
+    font-size: 1.3rem;
+}
+
+h3 {
+    font-size: 1.1rem;
+}
+
+a {
+    color: var(--primary);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* 3. REUSABLE LAYOUT CLASSES
+   ================================================== */
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin-inline: auto;
+}
+
+.section {
+    margin-block: 24px;
+}
+
+.card {
+    padding: 20px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.card h2,
+.card h3 {
+    margin-top: 0;
+}
+
+.muted {
+    color: var(--muted);
+}
+
+.full-width {
+    width: 100%;
+}
+
+
+/* 4. HEADER AND NAVIGATION
+   Mobile-first layout using Flexbox.
+   ================================================== */
+
+.site-header {
+    background-color: var(--primary);
+    color: white;
+    padding: 16px 0;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand {
+    color: white;
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* 5. HERO SECTION
+   ================================================== */
+
+.hero {
+    margin-top: 24px;
+    padding: 32px 20px;
+    background-color: #e3eaf4;
+    text-align: center;
+    border-radius: var(--radius);
+}
+
+.hero h1 {
+    margin-top: 0;
+}
+
+.hero .actions {
+    justify-content: center;
+}
+
+
+/* 6. BUTTONS AND ACTIONS
+   Shared styling for links and button elements.
+   ================================================== */
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--primary-dark);
+    color: white;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--primary);
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+/* Visible keyboard focus improves accessibility. */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #d69e36;
+    outline-offset: 3px;
+}
+
+
+/* 7. GRID LAYOUTS
+   Start with one column on small screens.
+   ================================================== */
+
+.feature-grid,
+.profile-grid,
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+
+/* 8. FORM STYLES
+   ================================================== */
+
+.form-card {
+    width: 100%;
+    max-width: 600px;
+    margin: 24px auto;
+    padding: 24px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.form-card h1 {
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+    color: var(--text);
+    background-color: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+input[readonly] {
+    background-color: #eef1f5;
+    color: var(--muted);
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0 0 20px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+legend {
+    padding: 0 8px;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.form-footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.demo-section {
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+    text-align: center;
+}
+
+.notice {
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #eef2f7;
+    border-left: 4px solid var(--primary);
+    font-size: 0.9rem;
+}
+
+
+/* 9. STUDENT PROFILE
+   ================================================== */
+
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.profile-header h2,
+.profile-header p {
+    margin: 4px 0;
+}
+
+.avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+
+    /* Centres the initials horizontally and vertically. */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.details {
+    margin-bottom: 0;
+}
+
+.details dt {
+    font-weight: bold;
+    color: var(--primary);
+}
+
+.details dd {
+    margin: 4px 0 16px;
+    overflow-wrap: anywhere;
+}
+
+
+/* 10. ADMINISTRATION DASHBOARD
+   ================================================== */
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-card h2 {
+    font-size: 1rem;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary);
+    margin: 8px 0;
+}
+
+
+/* 11. RESPONSIVE TABLE
+   ================================================== */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+}
+
+caption {
+    padding: 10px;
+    text-align: left;
+    color: var(--muted);
+}
+
+th,
+td {
+    padding: 12px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary);
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f6f9;
+}
+
+.status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.status.active {
+    background-color: #e6f4ea;
+    color: #176534;
+}
+
+.status.inactive {
+    background-color: #fce8e8;
+    color: #a12626;
+}
+
+
+/* 12. FOOTER
+   ================================================== */
+
+.site-footer {
+    margin-top: 24px;
+    padding: 16px;
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+
+/* 13. TABLET AND DESKTOP RESPONSIVENESS
+   Apply additional styles as screen width increases.
+   ================================================== */
+
+@media (min-width: 768px) {
+
+    .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .hero {
+        padding: 56px 32px;
+    }
+
+    .hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .feature-grid,
+    .profile-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .profile-header {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .form-card {
+        padding: 32px;
+    }
+}
+
+
+/* 14. LARGE DESKTOP SCREENS
+   ================================================== */
+
+@media (min-width: 1024px) {
+
+    .feature-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .hero {
+        padding: 64px 40px;
+    }
+}
