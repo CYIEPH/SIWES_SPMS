@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Login | SPMS</title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Student Profile Management System</h1>
+
+        <nav>
+            <a href="../Day%201/index.html">Home</a> |
+            <a href="registration.html">Register</a> |
+            <a href="login.html">Login</a> |
+            <a href="edit-profile.html">Edit Profile</a>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <main>
+
+        <h2>Student Login</h2>
+
+        <p>Enter your matriculation number and password.</p>
+
+        <p>This is a practice form. Do not enter real credentials.</p>
+
+        <!--
+            POST is used because login credentials
+            should not appear in URL query parameters.
+
+            Actual authentication will require PHP,
+            database connectivity and password verification.
+        -->
+        <form action="" method="post">
+
+            <fieldset>
+
+                <legend>Login Credentials</legend>
+
+                <p>
+                    <label for="matric">Matriculation Number:</label><br>
+
+                    <input type="text"
+                           id="matric"
+                           name="matric_number"
+                           autocomplete="username"
+                           required>
+                </p>
+
+                <p>
+                    <label for="password">Password:</label><br>
+
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           autocomplete="current-password"
+                           required>
+                </p>
+
+                <!-- Submits the login credentials -->
+                <button type="submit">Login</button>
+
+            </fieldset>
+
+        </form>
+
+        <p>
+            Do not have an account?
+            <a href="registration.html">Register here</a>.
+        </p>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Profile Management System.</p>
+        <p>SIWES Practical Training Project.</p>
+    </footer>
+
+</body>
+
+</html>

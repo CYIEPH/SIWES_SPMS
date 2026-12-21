@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Enables responsive layouts on mobile devices -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Layout Practice | SPMS</title>
+
+    <!-- Reuse the foundational stylesheet from Day 3 -->
+    <link rel="stylesheet" href="../Day%203/style.css">
+
+    <!-- Load the Day 4 layout stylesheet -->
+    <link rel="stylesheet" href="layout.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Student Profile Management System</h1>
+
+        <!-- Flexbox navigation container -->
+        <nav class="flex-navigation">
+
+            <a href="../Day%201/index.html">Home</a>
+
+            <a href="../Day%202/registration.html">
+                Register
+            </a>
+
+            <a href="../Day%202/login.html">
+                Login
+            </a>
+
+            <a href="../Day%202/edit-profile.html">
+                Edit Profile
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <h2>CSS Layout and Responsive Design Practice</h2>
+
+        <p>
+            This page demonstrates different CSS layout
+            techniques using examples related to the SPMS.
+        </p>
+
+
+        <!-- ==========================================
+             EXERCISE 1: DISPLAY PROPERTY
+             ========================================== -->
+
+        <section class="practice-section">
+
+            <h2>1. CSS Display Property</h2>
+
+            <h3>Block Elements</h3>
+
+            <div class="block-example">Block Element 1</div>
+
+            <div class="block-example">Block Element 2</div>
+
+            <h3>Inline Elements</h3>
+
+            <span class="inline-example">Inline 1</span>
+
+            <span class="inline-example">Inline 2</span>
+
+            <span class="inline-example">Inline 3</span>
+
+            <h3>Inline-block Elements</h3>
+
+            <span class="inline-block-example">Item 1</span>
+
+            <span class="inline-block-example">Item 2</span>
+
+            <span class="inline-block-example">Item 3</span>
+
+        </section>
+
+
+        <!-- ==========================================
+             EXERCISE 2: FLEXBOX
+             ========================================== -->
+
+        <section class="practice-section">
+
+            <h2>2. CSS Flexbox</h2>
+
+            <p>
+                The following elements are arranged
+                using a flexible row layout.
+            </p>
+
+            <!-- Parent flex container -->
+            <div class="flex-container">
+
+                <!-- Direct children become flex items -->
+                <div class="flex-item">Student Records</div>
+
+                <div class="flex-item">User Accounts</div>
+
+                <div class="flex-item">Profile Updates</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             EXERCISE 3: CSS GRID
+             ========================================== -->
+
+        <section class="practice-section">
+
+            <h2>3. CSS Grid</h2>
+
+            <p>
+                The following cards adapt to the
+                available viewport width.
+            </p>
+
+            <!-- Parent grid container -->
+            <div class="grid-container">
+
+                <article class="feature-card">
+
+                    <h3>Student Registration</h3>
+
+                    <p>Create a new student account.</p>
+
+                    <a href="../Day%202/registration.html"
+                       class="card-link">
+                        Register
+                    </a>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>Student Login</h3>
+
+                    <p>Access an existing student account.</p>
+
+                    <a href="../Day%202/login.html"
+                       class="card-link">
+                        Login
+                    </a>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>Profile Management</h3>
+
+                    <p>View and update student information.</p>
+
+                    <a href="../Day%202/edit-profile.html"
+                       class="card-link">
+                        Edit Profile
+                    </a>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>Student Records</h3>
+
+                    <p>Organise student academic information.</p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>Account Security</h3>
+
+                    <p>Protect student account information.</p>
+
+                </article>
+
+                <article class="feature-card">
+
+                    <h3>Administration</h3>
+
+                    <p>Manage student records and accounts.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             EXERCISE 4: CSS POSITIONING
+             ========================================== -->
+
+        <section class="practice-section">
+
+            <h2>4. CSS Positioning</h2>
+
+            <!-- Relatively positioned parent container -->
+            <div class="position-container">
+
+                <!-- Absolutely positioned child element -->
+                <span class="status-label">Active</span>
+
+                <h3>Sample Student Profile</h3>
+
+                <p>Name: Sample Student</p>
+
+                <p>Department: Computer Science</p>
+
+                <p>Level: 400 Level</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==========================================
+             EXERCISE 5: RESPONSIVE DESIGN
+             ========================================== -->
+
+        <section class="practice-section">
+
+            <h2>5. Responsive Design</h2>
+
+            <p>
+                Resize the browser window to observe
+                how the layout changes.
+            </p>
+
+            <!-- CSS determines which message is visible -->
+
+            <div class="screen-message mobile-message">
+                Mobile Layout: Below 768px
+            </div>
+
+            <div class="screen-message tablet-message">
+                Tablet Layout: 768px to below 1024px
+            </div>
+
+            <div class="screen-message desktop-message">
+                Desktop Layout: 1024px and above
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>&copy; 2026 Student Profile Management System.</p>
+
+        <p>SIWES Practical Training Project.</p>
+
+    </footer>
+
+</body>
+
+</html>
