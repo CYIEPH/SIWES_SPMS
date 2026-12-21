@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Enables proper display on different screen sizes -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration | SPMS</title>
+</head>
+
+<body>
+
+    <!-- Website header -->
+    <header>
+        <h1>Student Profile Management System</h1>
+
+        <!-- Navigation between practice pages -->
+        <nav>
+            <a href="../Day%201/index.html">Home</a> |
+            <a href="registration.html">Register</a> |
+            <a href="login.html">Login</a> |
+            <a href="edit-profile.html">Edit Profile</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main page content -->
+    <main>
+
+        <h2>Student Registration</h2>
+
+        <p>Complete the form below to create a student account.</p>
+
+        <p>This is a practice form. Use fictional information only.</p>
+
+        <!--
+            The form collects student information.
+
+            action="" submits to the current page.
+            POST sends data in the request body.
+            multipart/form-data supports file uploads.
+
+            No backend processing is implemented yet.
+        -->
+        <form action="" method="post" enctype="multipart/form-data">
+
+            <!-- Group personal information -->
+            <fieldset>
+
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="fullname">Full Name:</label><br>
+
+                    <input type="text"
+                           id="fullname"
+                           name="fullname"
+                           autocomplete="name"
+                           required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           autocomplete="email"
+                           required>
+                </p>
+
+                <p>
+                    <label for="phone">Phone Number:</label><br>
+
+                    <input type="tel"
+                           id="phone"
+                           name="phone"
+                           autocomplete="tel"
+                           placeholder="08012345678">
+                </p>
+
+                <p>
+                    <label for="dob">Date of Birth:</label><br>
+
+                    <input type="date"
+                           id="dob"
+                           name="dob">
+                </p>
+
+                <!--
+                    Radio buttons with the same name
+                    allow only one option to be selected.
+                -->
+                <fieldset>
+
+                    <legend>Gender</legend>
+
+                    <input type="radio"
+                           id="male"
+                           name="gender"
+                           value="male">
+
+                    <label for="male">Male</label>
+
+                    <input type="radio"
+                           id="female"
+                           name="gender"
+                           value="female">
+
+                    <label for="female">Female</label>
+
+                </fieldset>
+
+                <p>
+                    <label for="address">Residential Address:</label><br>
+
+                    <textarea id="address"
+                              name="address"
+                              rows="4"
+                              cols="30"></textarea>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Group academic information -->
+            <fieldset>
+
+                <legend>Academic Information</legend>
+
+                <p>
+                    <label for="matric">Matriculation Number:</label><br>
+
+                    <input type="text"
+                           id="matric"
+                           name="matric_number"
+                           required>
+                </p>
+
+                <p>
+                    <label for="department">Department:</label><br>
+
+                    <input type="text"
+                           id="department"
+                           name="department"
+                           required>
+                </p>
+
+                <p>
+                    <label for="level">Current Level:</label><br>
+
+                    <!-- Dropdown selection -->
+                    <select id="level" name="level" required>
+
+                        <option value="">Select Level</option>
+                        <option value="100">100 Level</option>
+                        <option value="200">200 Level</option>
+                        <option value="300">300 Level</option>
+                        <option value="400">400 Level</option>
+                        <option value="500">500 Level</option>
+
+                    </select>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <!-- Group account information -->
+            <fieldset>
+
+                <legend>Account Information</legend>
+
+                <p>
+                    <label for="photo">Profile Photograph:</label><br>
+
+                    <!-- Allows selection of image files -->
+                    <input type="file"
+                           id="photo"
+                           name="profile_image"
+                           accept="image/*">
+                </p>
+
+                <p>
+                    <label for="password">Password:</label><br>
+
+                    <!-- Password characters are visually masked -->
+                    <input type="password"
+                           id="password"
+                           name="password"
+                           minlength="8"
+                           autocomplete="new-password"
+                           required>
+
+                    <br>
+                    <small>Use at least eight characters.</small>
+                </p>
+
+                <p>
+                    <label for="confirm-password">Confirm Password:</label><br>
+
+                    <input type="password"
+                           id="confirm-password"
+                           name="confirm_password"
+                           minlength="8"
+                           autocomplete="new-password"
+                           required>
+                </p>
+
+            </fieldset>
+
+            <p>
+                <input type="checkbox"
+                       id="confirmation"
+                       name="confirmation"
+                       value="yes"
+                       required>
+
+                <label for="confirmation">
+                    I confirm that the supplied information is correct.
+                </label>
+            </p>
+
+            <!-- Form control buttons -->
+            <button type="submit">Register</button>
+
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="login.html">Login here</a>.
+        </p>
+
+    </main>
+
+    <hr>
+
+    <!-- Website footer -->
+    <footer>
+        <p>&copy; 2026 Student Profile Management System.</p>
+        <p>SIWES Practical Training Project.</p>
+    </footer>
+
+</body>
+
+</html>

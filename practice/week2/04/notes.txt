@@ -1,0 +1,43 @@
+
+Add the new stylesheet immediately after the Day 3 stylesheet in their respective <head> sections.
+    <!-- Foundational CSS styling from Day 3 -->
+    <link rel="stylesheet" href="../Day%203/style.css">
+
+    <!-- Responsive layout improvements from Day 4 -->
+    <link rel="stylesheet" href="../Day%204/responsive.css">
+
+In the Day 2 navigation elements, remove the vertical bar separators (|) between the anchor elements.
+Flexbox now handles the spacing between navigation links through the gap property.
+
+Experiment 1 – Flexbox alignment
+    Find this declaration in layout.css:
+        justify-content: center;
+    Replace its value temporarily with:
+        justify-content: space-between;
+    ...Observe the navigation links. Also experiment with flex-start, flex-end and space-evenly.
+
+Experiment 2 – Grid columns
+    Change the desktop grid declaration from:
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    To:
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    ...Observe how the six cards are rearranged.
+
+Experiment 3 – CSS positioning
+    Change the status label from:
+        top: 10px;
+        right: 10px;
+    To:
+        bottom: 10px;
+        left: 10px;
+    ...Observe how absolute positioning changes the label's location. Notice that it may overlap other content because it is outside normal document flow.
+
+Experiment 4 – Media queries
+    Change the tablet breakpoint from:
+        @media (min-width: 768px)
+    To:
+        @media (min-width: 600px)
+    ...Resize the browser and observe when the layout changes.
+
+Restore all original values after completing the experiments.
+
