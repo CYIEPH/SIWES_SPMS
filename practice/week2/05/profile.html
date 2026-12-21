@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile | SPMS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="brand">SPMS</a>
+
+            <nav aria-label="Student navigation">
+                <a href="profile.html"
+                   aria-current="page">Profile</a>
+                <a href="edit-profile.html">Edit Profile</a>
+                <a href="login.html">Exit Demo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="section">
+
+            <h1>Student Profile</h1>
+
+            <p class="notice">
+                The following information is fictional
+                and is provided for demonstration purposes.
+            </p>
+
+            <div class="card profile-header">
+
+                <!--
+                    A text-based avatar avoids requiring
+                    an external profile image.
+                -->
+                <div class="avatar" aria-hidden="true">SS</div>
+
+                <div>
+                    <h2>Sample Student</h2>
+                    <p>DEMO/2026/001</p>
+                    <p class="muted">Computer Science</p>
+                </div>
+
+            </div>
+
+            <!-- CSS Grid controls the profile information layout. -->
+            <div class="profile-grid">
+
+                <section class="card">
+
+                    <h2>Personal Information</h2>
+
+                    <!--
+                        A description list associates terms (dt)
+                        with their corresponding values (dd).
+                    -->
+                    <dl class="details">
+                        <dt>Full Name</dt>
+                        <dd>Sample Student</dd>
+
+                        <dt>Email Address</dt>
+                        <dd>student@example.com</dd>
+
+                        <dt>Phone Number</dt>
+                        <dd>08000000000</dd>
+                    </dl>
+
+                </section>
+
+                <section class="card">
+
+                    <h2>Academic Information</h2>
+
+                    <dl class="details">
+                        <dt>Matric Number</dt>
+                        <dd>DEMO/2026/001</dd>
+
+                        <dt>Department</dt>
+                        <dd>Computer Science</dd>
+
+                        <dt>Level</dt>
+                        <dd>400 Level</dd>
+
+                        <dt>Institution</dt>
+                        <dd>Umaru Musa Yar'adua University</dd>
+                    </dl>
+
+                </section>
+
+            </div>
+
+            <div class="actions">
+                <a href="edit-profile.html" class="btn">
+                    Edit Profile
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 SPMS | SIWES Project</p>
+    </footer>
+
+</body>
+</html>
