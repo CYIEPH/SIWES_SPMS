@@ -1,15 +1,18 @@
 # Project Team Members
 
-## Student Profile Management System (SPMS)
+## Student Work Experience Scheme (SIWES) – Student Profile Management System (SPMS)
 
-This document contains our details as the participating students of UMYU, Katsina under the SIWIES Programme, that contributed to the development of the Student Profile Management System (SPMS) as part of the SIWES practical project.
+This document contains the details of only those participants who contributed (as part of the SIWES practical) and add their details here by themselves.
+Only the students of UMYU, Katsina, under the SIWIES Programme, that contributed to the development of this Project (SPMS) are listed.
+
+**Note:** For privacy reason, some member details are not included.
 
 ### Team Members
 
 | S/N | Full Name | Email Address | Phone Number | Matriculation Number | Role |
 |:---:|---|---|---|---|---|
-| 1 | Saifullahi Salisu Muhammad | salisumuhdsaifullahi@gmail.com | 080XXXXXXXX | U1/23/CSC/XXXX | Project Lead |
-| 2 | | | | | |
+| 1 | Saifullahi Salisu Muhammad | salisumuhdsaifullahi@gmail.com | 080XXXXXXXX | U1/23/CSC/XXXX | Project Lead & Instructor|
+| 2 | Hauwa'u Ibrahim Tanwa | add your email here | 080XXXXXXXX | U1/23/CSC/XXXX | Contributor – 1st |
 | 3 | | | | | |
 | 4 | | | | | |
 | 5 | | | | | |
@@ -17,7 +20,11 @@ This document contains our details as the participating students of UMYU, Katsin
 | 7 | | | | | |
 | 8 | | | | | |
 | 9 | | | | | |
-| 10 | | | | | |
+| 11 | | | | | |
+| 12 | | | | | |
+| 13 | | | | | |
+| 14 | | | | | |
+| n | | | | | |
 
 ### Project Information
 
@@ -42,5 +49,3 @@ All team members are expected to:
 7. Communicate challenges and provide updates on assigned tasks.
 
 ---
-
-**Note:** For privacy reason, not all members personal information will be published.
