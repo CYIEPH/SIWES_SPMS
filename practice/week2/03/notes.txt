@@ -1,0 +1,30 @@
+in the previous days html files, ensure to add the line:
+    <link rel="stylesheet" href="../03/style.css">
+
+
+
+A small CSS cascade experiment - Add this temporary code at the bottom of style.css:
+    /* CSS cascade experiment */
+
+    p {
+        color: black;
+    }
+
+    .notice {
+        color: red;
+    }
+
+    #special-notice {
+        color: blue;
+    }
+
+
+Then add this paragraph to one of your HTML pages:
+    <p class="notice" id="special-notice">
+        This paragraph is for testing CSS specificity.
+    </p>
+
+
+(The color displayed should be blue because the ID selector has greater specificity than the class and element selectors in this example.)
+
+THIS IS TO PRACTICE AND EXPERIMENT THE CONCEPTS LEARNED
