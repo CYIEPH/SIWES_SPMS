@@ -1,0 +1,129 @@
+# =====================================================
+# SIWES SPMS - GIT IGNORE CONFIGURATION
+# =====================================================
+#
+# This file tells Git which untracked files and
+# directories should be ignored.
+#
+# Ignored files remain on the local computer.
+# Git simply avoids adding them to version control.
+#
+# =====================================================
+
+
+# -----------------------------------------------------
+# 1. ENVIRONMENT AND SECRET CONFIGURATION
+# -----------------------------------------------------
+
+# Ignore the local environment configuration file.
+# It may contain database passwords and other secrets.
+.env
+
+# Ignore environment-specific variations.
+.env.*
+
+# Allow the example environment template to be tracked.
+!.env.example
+
+
+# -----------------------------------------------------
+# 2. PHP DEPENDENCIES
+# -----------------------------------------------------
+
+# Composer installs third-party PHP packages here.
+# These packages can normally be installed again
+# using the project's Composer dependency files.
+vendor/
+
+
+# -----------------------------------------------------
+# 3. JAVASCRIPT DEPENDENCIES
+# -----------------------------------------------------
+
+# Ignore packages installed through npm.
+node_modules/
+
+
+# -----------------------------------------------------
+# 4. GENERATED LOGS
+# -----------------------------------------------------
+
+# Ignore files ending with .log.
+*.log
+
+# Ignore temporary application logs.
+logs/
+
+# Ignore generated log storage.
+storage/logs/
+
+
+# -----------------------------------------------------
+# 5. TEMPORARY FILES
+# -----------------------------------------------------
+
+# Ignore common temporary files.
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Ignore operating-system temporary directories.
+tmp/
+temp/
+
+
+# -----------------------------------------------------
+# 6. WINDOWS SYSTEM FILES
+# -----------------------------------------------------
+
+# Windows folder view configuration.
+Desktop.ini
+
+# Windows thumbnail database.
+Thumbs.db
+
+# Windows recycle-bin metadata.
+$RECYCLE.BIN/
+
+
+# -----------------------------------------------------
+# 7. MACOS SYSTEM FILES
+# -----------------------------------------------------
+
+.DS_Store
+.AppleDouble
+.LSOverride
+
+
+# -----------------------------------------------------
+# 8. VISUAL STUDIO CODE
+# -----------------------------------------------------
+
+# Ignore VS Code log files.
+.vscode/*.log
+
+# Ignore VS Code workspace storage.
+.vscode/.history/
+
+
+# -----------------------------------------------------
+# 9. IDE AND EDITOR TEMPORARY FILES
+# -----------------------------------------------------
+
+.idea/
+*.sublime-workspace
+
+
+# -----------------------------------------------------
+# 10. GENERATED PHP DOCUMENTATION
+# -----------------------------------------------------
+
+# Ignore generated documentation output.
+phpdoc/
+
+
+# -----------------------------------------------------
+# END OF CONFIGURATION
+# -----------------------------------------------------
