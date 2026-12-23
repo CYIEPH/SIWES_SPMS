@@ -1,0 +1,45 @@
+@startuml
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam actorStyle awesome
+
+actor Student
+actor Administrator as Admin
+
+rectangle "Student Profile Management System (SPMS)" {
+  usecase "Register account" as UC_Register
+  usecase "Log in" as UC_Login
+  usecase "View own profile" as UC_ViewOwn
+  usecase "Update own profile" as UC_UpdateOwn
+  usecase "Log out" as UC_Logout
+
+  usecase "View all students" as UC_List
+  usecase "View student details" as UC_Details
+  usecase "Add student record" as UC_Add
+  usecase "Edit student record" as UC_Edit
+  usecase "Delete student record" as UC_Delete
+}
+
+Student --> UC_Register
+Student --> UC_Login
+Student --> UC_ViewOwn
+Student --> UC_UpdateOwn
+Student --> UC_Logout
+
+Admin --> UC_Login
+Admin --> UC_List
+Admin --> UC_Details
+Admin --> UC_Add
+Admin --> UC_Edit
+Admin --> UC_Delete
+Admin --> UC_Logout
+
+UC_ViewOwn ..> UC_Login : requires authenticated student session
+UC_UpdateOwn ..> UC_Login : requires authenticated student session
+UC_List ..> UC_Login : requires authenticated admin session
+UC_Details ..> UC_Login : requires authenticated admin session
+UC_Add ..> UC_Login : requires authenticated admin session
+UC_Edit ..> UC_Login : requires authenticated admin session
+UC_Delete ..> UC_Login : requires authenticated admin session
+@enduml
