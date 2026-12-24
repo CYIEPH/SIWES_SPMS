@@ -1,4 +1,4 @@
-# SIWES_PRAC
+# SIWES_PRACTICAL_PROJECT
 ### Student Industrial Work Experience Scheme – Practical Project
 
 Hello, good morning, dear colleagues!
