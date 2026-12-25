@@ -8,10 +8,11 @@ The sitemap shows the proposed page hierarchy and how the pages are grouped. It 
 
 ```mermaid
 flowchart TD
-    A["SPMS"]
-    A --> P["Public area"]
-    A --> S["Student area (authenticated)"]
-    A --> AD["Admin area (authenticated)"]
+    A["SPMS – Student Profile Management System"]
+
+    A --> P["Public Area"]
+    A --> S["Student Area – Protected"]
+    A --> AD["Admin Area – Protected"]
 
     P --> P1["Home / Welcome"]
     P --> P2["Student Registration"]
@@ -20,13 +21,18 @@ flowchart TD
     S --> S1["Student Dashboard"]
     S1 --> S2["View My Profile"]
     S1 --> S3["Update My Profile"]
+    S1 --> S4["Logout"]
 
     AD --> AD1["Admin Dashboard"]
-    AD1 --> AD2["Student Records"]
-    AD2 --> AD3["View Student Details"]
-    AD2 --> AD4["Add Student"]
-    AD3 --> AD5["Edit Student Record"]
-    AD3 --> AD6["Delete Student Record"]
+    AD1 --> AD2["Manage Students"]
+    AD1 --> AD3["Add Student"]
+
+    AD2 --> AD4["View All Students"]
+    AD4 --> AD5["View Student Details"]
+    AD5 --> AD6["Edit Student Record"]
+    AD5 --> AD7["Delete Student Record – Confirmation"]
+
+    AD1 --> AD8["Logout"]
 ```
 
 ## 3. Page inventory
